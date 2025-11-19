@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="Library.app.controllers.SelectMemberDialogController"
+      spacing="15"
+      style="-fx-padding: 20; -fx-background: linear-gradient(to bottom, #e0f2fe, #f0f9ff);">
+
+    <Label text="Select a Member" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #1e3a8a;"/>
+
+    <TextField fx:id="searchField" promptText="Search by name or ID..." 
+               style="-fx-background-color: white; -fx-background-radius: 5; -fx-padding: 10;"/>
+
+    <TableView fx:id="memberTable" VBox.vgrow="ALWAYS" 
+               style="-fx-background-color: white; -fx-background-radius: 10;">
+        <columns>
+            <TableColumn fx:id="idColumn" text="Member ID" prefWidth="150"/>
+            <TableColumn fx:id="nameColumn" text="Name" prefWidth="250"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <Button text="Select" onAction="#handleSelect" 
+                style="-fx-background-color: linear-gradient(to bottom, #1e3a8a, #1e40af); -fx-text-fill: white; -fx-padding: 10 30; -fx-background-radius: 5; -fx-cursor: hand;"/>
+        <Button text="Cancel" onAction="#handleCancel" 
+                style="-fx-background-color: linear-gradient(to bottom, #dc2626, #b91c1c); -fx-text-fill: white; -fx-padding: 10 30; -fx-background-radius: 5; -fx-cursor: hand;"/>
+    </HBox>
+
+</VBox>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="40"
+      stylesheets="@admin_dashboard.css"
+      style="-fx-padding: 50; -fx-background: linear-gradient(to bottom right, #1e3a8a, #0c4a6e);"
+      prefWidth="800" prefHeight="600"
+      xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="Library.app.controllers.AdminDashboardController">
+
+    <VBox alignment="CENTER" spacing="30" 
+          style="-fx-background-color: rgba(255, 255, 255, 0.95); -fx-background-radius: 30; -fx-padding: 50;"
+          maxWidth="550">
+
+        <!-- Title -->
+        <Label text="ADMIN DASHBOARD" 
+               style="-fx-font-size: 32px; -fx-font-weight: bold; -fx-text-fill: #1e40af;" />
+
+        <Label text="Library Management System" 
+               style="-fx-text-fill: #6b7280; -fx-font-size: 16px;" />
+
+        <VBox alignment="CENTER" spacing="15" style="-fx-padding: 20 0 0 0;">
+
+            <!-- Add Member Button -->
+            <Button text="Add New Member" onAction="#handleAddMember"
+                    styleClass="admin-button"
+                    prefWidth="320" prefHeight="55" />
+
+            <!-- Add Item Button -->
+            <Button text="Add New Item" onAction="#handleAddItem"
+                    styleClass="admin-button"
+                    prefWidth="320" prefHeight="55" />
+
+            <!-- Checkout Book Button -->
+            <Button text="Manage Borrowing" onAction="#handleCheckInOutExtend"
+                    styleClass="admin-button"
+                    prefWidth="320" prefHeight="55" />
+
+            <!-- View Books Button -->
+            <Button text="View All Books" onAction="#handleViewBooks"
+                    styleClass="admin-button"
+                    prefWidth="320" prefHeight="55" />
+
+            <!-- Record History Button -->
+            <Button text="Record History" onAction="#handleRecordHistory"
+                    styleClass="admin-button"
+                    prefWidth="320" prefHeight="55" />
+
+            <!-- View Members Button -->
+            <Button text="View All Members" onAction="#handleViewMembers"
+                    styleClass="admin-button"
+                    prefWidth="320" prefHeight="55" />
+
+        </VBox>
+
+        <!-- Logout Button -->
+        <Button fx:id="backBtn" text="Logout" onAction="#handleBack"
+                styleClass="logout-button"
+                prefWidth="200" prefHeight="45">
+            <VBox.margin>
+                <Insets top="20"/>
+            </VBox.margin>
+        </Button>
+
+    </VBox>
+
+</VBox>

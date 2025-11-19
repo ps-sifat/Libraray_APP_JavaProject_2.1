@@ -1,0 +1,41 @@
+
+
+.admin-button {
+    -fx-background-color: linear-gradient(to right, #1e3a8a, #1e40af);
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 30;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(30, 58, 138, 0.6), 15, 0, 0, 3);
+}
+
+.admin-button:hover {
+    -fx-background-color: linear-gradient(to right, #2563eb, #3b82f6);
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.8), 20, 0, 0, 5);
+}
+
+.admin-button:pressed {
+    -fx-background-color: linear-gradient(to right, #1e40af, #1d4ed8);
+    -fx-effect: dropshadow(gaussian, rgba(30, 64, 175, 0.9), 10, 0, 0, 2);
+}
+
+.member-button {
+    -fx-background-color: linear-gradient(to right, #0c4a6e, #0369a1);
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 30;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(12, 74, 110, 0.6), 15, 0, 0, 3);
+}
+
+.member-button:hover {
+    -fx-background-color: linear-gradient(to right, #0284c7, #0ea5e9);
+    -fx-effect: dropshadow(gaussian, rgba(2, 132, 199, 0.8), 20, 0, 0, 5);
+}
+
+.member-button:pressed {
+    -fx-background-color: linear-gradient(to right, #075985, #0c4a6e);
+    -fx-effect: dropshadow(gaussian, rgba(7, 89, 133, 0.9), 10, 0, 0, 2);
+}

@@ -1,0 +1,56 @@
+/* common.css */
+
+.root {
+    -fx-background-color: #f9fafb;
+}
+
+.glass-card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 15;
+    -fx-padding: 40;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 4);
+}
+
+.neon-text {
+    -fx-font-weight: 900;
+    -fx-font-size: 36px;
+    -fx-text-fill: #111827;
+}
+
+.neon-text.accent {
+    -fx-text-fill: #2563eb;
+}
+
+.subtitle {
+    -fx-text-fill: #6b7280;
+    -fx-font-size: 16px;
+    -fx-padding: 20 0 20 0;
+}
+
+.button.admin {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: 600;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+}
+
+.button.admin:hover {
+    -fx-background-color: #1e40af;
+}
+
+.button.member {
+    -fx-background-color: white;
+    -fx-text-fill: #2563eb;
+    -fx-font-size: 18px;
+    -fx-font-weight: 600;
+    -fx-background-radius: 10;
+    -fx-border-color: #2563eb;
+    -fx-border-width: 2;
+    -fx-cursor: hand;
+}
+
+.button.member:hover {
+    -fx-background-color: #eff6ff;
+}

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="Library.app.controllers.RecordsController"
+            style="-fx-background: linear-gradient(to bottom, #e0f2fe, #f0f9ff);"
+            prefWidth="1000" prefHeight="700">
+
+    <top>
+        <VBox spacing="20" style="-fx-background-color: white; -fx-padding: 25; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 2);">
+            <Label text="My Borrowing Records" style="-fx-text-fill: #1e40af; -fx-font-size: 28px; -fx-font-weight: bold;">
+                <font>
+                    <Font name="System Bold" size="28"/>
+                </font>
+            </Label>
+
+            <Label fx:id="memberNameLabel" text="Member: Loading..." style="-fx-text-fill: #374151; -fx-font-size: 15px; -fx-font-weight: bold;">
+                <font>
+                    <Font size="15"/>
+                </font>
+            </Label>
+
+            <Separator style="-fx-background-color: #cbd5e1;"/>
+
+            <HBox spacing="40" alignment="CENTER_LEFT">
+                <VBox spacing="5" alignment="CENTER_LEFT">
+                    <Label text="Total Records" style="-fx-text-fill: #6b7280; -fx-font-size: 12px; -fx-font-weight: bold;" />
+                    <Label fx:id="totalBorrowedLabel" style="-fx-text-fill: #0369a1; -fx-font-size: 24px; -fx-font-weight: bold;" text="0" />
+                </VBox>
+                <VBox spacing="5" alignment="CENTER_LEFT">
+                    <Label text="Currently Borrowed" style="-fx-text-fill: #6b7280; -fx-font-size: 12px; -fx-font-weight: bold;" />
+                    <Label fx:id="currentlyBorrowedLabel" style="-fx-text-fill: #10b981; -fx-font-size: 24px; -fx-font-weight: bold;" text="0" />
+                </VBox>
+                <VBox spacing="5" alignment="CENTER_LEFT">
+                    <Label text="Overdue Items" style="-fx-text-fill: #6b7280; -fx-font-size: 12px; -fx-font-weight: bold;" />
+                    <Label fx:id="overdueCountLabel" style="-fx-text-fill: #ef4444; -fx-font-size: 24px; -fx-font-weight: bold;" text="0" />
+                </VBox>
+            </HBox>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox spacing="15" style="-fx-padding: 20;">
+            <Label text="Checkout History" textFill="#333">
+                <font>
+                    <Font name="System Bold" size="16"/>
+                </font>
+            </Label>
+
+            <TableView fx:id="recordsTable" VBox.vgrow="ALWAYS"
+                       style="-fx-background-color: white; -fx-border-color: #ddd; -fx-border-radius: 4;">
+                <columns>
+                    <TableColumn fx:id="itemIdColumn" text="Item ID" prefWidth="100"/>
+                    <TableColumn fx:id="itemNameColumn" text="Item Name" prefWidth="280"/>
+                    <TableColumn fx:id="actionTimeColumn" text="Action Time" prefWidth="180"/>
+                    <TableColumn fx:id="statusColumn" text="Status" prefWidth="120"/>
+                    <TableColumn fx:id="overdueColumn" text="Overdue" prefWidth="100"/>
+                </columns>
+                <placeholder>
+                    <Label text="No borrowing records found." textFill="#999">
+                        <font>
+                            <Font size="14"/>
+                        </font>
+                    </Label>
+                </placeholder>
+            </TableView>
+
+            <HBox spacing="10" alignment="CENTER">
+                <Button text="Back to Dashboard" onAction="#handleBack"
+                        style="-fx-background-color: linear-gradient(to right, #ef4444, #dc2626); -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 14px; -fx-cursor: hand; -fx-background-radius: 10;"
+                        prefWidth="220" prefHeight="45"/>
+            </HBox>
+
+            <Label fx:id="messageLabel" style="-fx-text-fill: #0369a1; -fx-font-size: 13px;" wrapText="true">
+                <font>
+                    <Font size="13"/>
+                </font>
+            </Label>
+        </VBox>
+    </center>
+
+</BorderPane>

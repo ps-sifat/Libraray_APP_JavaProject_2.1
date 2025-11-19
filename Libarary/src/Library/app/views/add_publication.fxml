@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="Library.app.controllers.AddPublicationController"
+            prefWidth="600" prefHeight="400">
+
+    <children>
+        <VBox spacing="10" alignment="TOP_CENTER" AnchorPane.topAnchor="20" AnchorPane.leftAnchor="50" AnchorPane.rightAnchor="50">
+            <HBox spacing="10">
+                <Label text="Title:" prefWidth="100"/>
+                <TextField fx:id="titleField" prefWidth="400"/>
+            </HBox>
+            <HBox spacing="10">
+                <Label text="Category:" prefWidth="100"/>
+                <TextField fx:id="categoryField" prefWidth="400"/>
+            </HBox>
+            <HBox spacing="10">
+                <Label text="Authors:" prefWidth="100"/>
+                <TextField fx:id="authorsField" promptText="Comma-separated" prefWidth="400"/>
+            </HBox>
+            <HBox spacing="10">
+                <Label text="Publish Date:" prefWidth="100"/>
+                <DatePicker fx:id="publishDatePicker" prefWidth="400"/>
+            </HBox>
+            <HBox spacing="10">
+                <Label text="Publisher:" prefWidth="100"/>
+                <TextField fx:id="publisherField" prefWidth="400"/>
+            </HBox>
+            <Label fx:id="messageLabel" textFill="red"/>
+            <HBox spacing="20" alignment="CENTER">
+                <Button text="Add Publication" onAction="#handleAddPublication" prefWidth="150"/>
+                <Button text="Back" onAction="#handleBack" prefWidth="100"/>
+            </HBox>
+
+        </VBox>
+    </children>
+</AnchorPane>

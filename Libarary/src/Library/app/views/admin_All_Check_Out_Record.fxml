@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="Library.app.controllers.AllCheckOutRecordController"
+            style="-fx-background-color: #2196F3;">
+
+    <top>
+        <VBox spacing="15" style="-fx-background-color: white; -fx-padding: 20;">
+            <Label text="All Checkout Records" textFill="#2196F3">
+                <font>
+                    <Font name="System Bold" size="24"/>
+                </font>
+            </Label>
+
+            <Separator/>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox spacing="10" style="-fx-padding: 20;">
+            <TableView fx:id="recordsTable" prefWidth="750" prefHeight="400">
+                <columns>
+                    <TableColumn fx:id="colItemId" text="Item ID" prefWidth="100" />
+                    <TableColumn fx:id="colBookName" text="Book Name" prefWidth="200" />
+                    <TableColumn fx:id="colMemberId" text="Member ID" prefWidth="100" />
+                    <TableColumn fx:id="colMemberName" text="Member Name" prefWidth="150" />
+                    <TableColumn fx:id="colActionTime" text="Action Time" prefWidth="150" />
+                    <TableColumn fx:id="colStatus" text="Status" prefWidth="100" />
+                </columns>
+            </TableView>
+
+            <HBox spacing="10" alignment="CENTER">
+                <Button text="Back to Dashboard" onAction="#handleBack"
+                        style="-fx-background-color: #757575; -fx-text-fill: white; -fx-font-weight: bold;"
+                        prefWidth="180" prefHeight="35"/>
+            </HBox>
+        </VBox>
+    </center>
+
+</BorderPane>

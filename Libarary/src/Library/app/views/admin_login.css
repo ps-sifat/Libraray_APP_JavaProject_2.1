@@ -1,0 +1,58 @@
+
+.modern-text-field {
+    -fx-background-color: white;
+    -fx-background-radius: 15;
+    -fx-border-color: #d1d5db;
+    -fx-border-width: 2;
+    -fx-border-radius: 15;
+    -fx-padding: 12 20 12 20;
+    -fx-font-size: 15px;
+    -fx-text-fill: #1f2937;
+    -fx-prompt-text-fill: #9ca3af;
+}
+
+.modern-text-field:focused {
+    -fx-border-color: #1e40af;
+    -fx-effect: dropshadow(gaussian, rgba(30, 64, 175, 0.3), 8, 0, 0, 0);
+    -fx-prompt-text-fill: #6b7280;
+}
+
+.login-button {
+    -fx-background-color: linear-gradient(to right, #1e3a8a, #1e40af);
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 25;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(30, 58, 138, 0.6), 15, 0, 0, 3);
+}
+
+.login-button:hover {
+    -fx-background-color: linear-gradient(to right, #2563eb, #3b82f6);
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.8), 20, 0, 0, 5);
+}
+
+.login-button:pressed {
+    -fx-background-color: linear-gradient(to right, #1e40af, #1d4ed8);
+    -fx-effect: dropshadow(gaussian, rgba(30, 64, 175, 0.9), 10, 0, 0, 2);
+}
+
+.back-button {
+    -fx-background-color: linear-gradient(to right, #ef4444, #dc2626);
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 20;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(239, 68, 68, 0.6), 12, 0, 0, 3);
+}
+
+.back-button:hover {
+    -fx-background-color: linear-gradient(to right, #f87171, #ef4444);
+    -fx-effect: dropshadow(gaussian, rgba(239, 68, 68, 0.8), 15, 0, 0, 5);
+}
+
+.back-button:pressed {
+    -fx-background-color: linear-gradient(to right, #dc2626, #b91c1c);
+    -fx-effect: dropshadow(gaussian, rgba(220, 38, 38, 0.9), 10, 0, 0, 2);
+}

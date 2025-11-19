@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<VBox alignment="CENTER" spacing="40"
+      stylesheets="@admin_common.css"
+      style="-fx-padding: 50; -fx-background: linear-gradient(to bottom right, #1e3a8a, #0c4a6e);"
+      prefWidth="800" prefHeight="600"
+      xmlns="http://javafx.com/javafx/25"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="Library.app.controllers.AddMemberController">
+
+    <VBox alignment="CENTER" spacing="30" 
+          style="-fx-background-color: rgba(255, 255, 255, 0.95); -fx-background-radius: 30; -fx-padding: 50;"
+          maxWidth="500">
+
+        <Label text="ADD NEW MEMBER" style="-fx-font-size: 32px; -fx-font-weight: bold; -fx-text-fill: #1e40af;" />
+        
+        <Label text="Enter member details" style="-fx-text-fill: #6b7280; -fx-font-size: 14px;" />
+
+        <VBox spacing="20" alignment="CENTER" style="-fx-padding: 20 0 0 0;">
+            <VBox spacing="8">
+                <Label text="Member Name" style="-fx-font-size: 14px; -fx-text-fill: #374151; -fx-font-weight: bold;" />
+                <TextField fx:id="nameField" promptText="Enter member name"
+                           styleClass="modern-text-field" prefWidth="350" prefHeight="45" />
+            </VBox>
+
+            <VBox spacing="8">
+                <Label text="Member ID" style="-fx-font-size: 14px; -fx-text-fill: #374151; -fx-font-weight: bold;" />
+                <TextField fx:id="idField" promptText="Enter member ID"
+                           styleClass="modern-text-field" prefWidth="350" prefHeight="45" />
+            </VBox>
+        </VBox>
+
+        <Button text="Add Member" onAction="#handleAddMember"
+                styleClass="success-button" prefWidth="200" prefHeight="50" />
+
+        <Label fx:id="messageLabel" style="-fx-font-size: 13px; -fx-font-weight: bold;" wrapText="true" />
+
+        <Button text="← Back" onAction="#handleBack"
+                styleClass="danger-button" prefWidth="180" prefHeight="40">
+            <VBox.margin><Insets top="10"/></VBox.margin>
+        </Button>
+
+    </VBox>
+
+</VBox>

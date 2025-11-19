@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane stylesheets="@admin_common.css"
+            style="-fx-background: linear-gradient(to bottom, #e0f2fe, #f0f9ff);"
+            prefWidth="1000" prefHeight="700"
+            xmlns="http://javafx.com/javafx/8"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="Library.app.controllers.RecordHistoryController">
+
+    <top>
+        <VBox spacing="20" style="-fx-background-color: white; -fx-padding: 25; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 2);">
+            <Label text="Borrowing Record History" style="-fx-text-fill: #1e40af; -fx-font-size: 28px; -fx-font-weight: bold;" />
+
+            <HBox spacing="15" alignment="CENTER_LEFT">
+                <Label text="Search:" style="-fx-text-fill: #374151; -fx-font-size: 14px; -fx-font-weight: bold;" />
+                <TextField fx:id="searchField" promptText="Search by Member ID or Item ID..."
+                           styleClass="modern-text-field" prefWidth="350" prefHeight="40" />
+                <Label text="Filter:" style="-fx-text-fill: #374151; -fx-font-size: 14px; -fx-font-weight: bold;" />
+                <ComboBox fx:id="filterBox" styleClass="modern-combo-box" prefWidth="180" prefHeight="40" />
+            </HBox>
+
+            <Label fx:id="messageLabel" style="-fx-text-fill: #0369a1; -fx-font-size: 13px;" wrapText="true" />
+        </VBox>
+    </top>
+
+    <center>
+        <VBox spacing="15" style="-fx-padding: 20;">
+            <Label text="Checkout History" style="-fx-text-fill: #374151; -fx-font-size: 16px; -fx-font-weight: bold;" />
+
+            <TableView fx:id="recordTable" VBox.vgrow="ALWAYS" styleClass="modern-table">
+                <columns>
+                    <TableColumn fx:id="memberColumn" text="Member ID" prefWidth="150" />
+                    <TableColumn fx:id="itemColumn" text="Item ID" prefWidth="150" />
+                    <TableColumn fx:id="checkoutColumn" text="Checkout Time" prefWidth="200" />
+                    <TableColumn fx:id="checkInColumn" text="Check-in Time" prefWidth="200" />
+                    <TableColumn fx:id="extendedColumn" text="Extended?" prefWidth="150" />
+                </columns>
+            </TableView>
+
+            <HBox spacing="15" alignment="CENTER">
+                <Button text="Back to Dashboard" onAction="#handleBack"
+                        styleClass="danger-button" prefWidth="220" prefHeight="45" />
+            </HBox>
+        </VBox>
+    </center>
+
+</BorderPane>

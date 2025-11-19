@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="40"
+      stylesheets="@member_dashboard.css"
+      style="-fx-padding: 50; -fx-background: linear-gradient(to bottom right, #1e3a8a, #0c4a6e);"
+      prefWidth="800" prefHeight="600"
+      xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="Library.app.controllers.MemberDashboardController">
+
+    <VBox alignment="CENTER" spacing="30" 
+          style="-fx-background-color: rgba(255, 255, 255, 0.95); -fx-background-radius: 30; -fx-padding: 50;"
+          maxWidth="500">
+
+        <Label fx:id="messageLabel" text="Hi, Member" 
+               style="-fx-font-size: 32px; -fx-font-weight: bold; -fx-text-fill: #1e40af;" />
+
+        <Label text="Member Dashboard" 
+               style="-fx-text-fill: #6b7280; -fx-font-size: 16px;" />
+
+        <VBox alignment="CENTER" spacing="20" style="-fx-padding: 20 0 0 0;">
+
+            <Button text="Search Books" onAction="#handleSearchBook"
+                    styleClass="dashboard-button"
+                    prefWidth="300" prefHeight="60" />
+
+            <Button text="Check Out Items" onAction="#handleCheckIn"
+                    styleClass="dashboard-button"
+                    prefWidth="300" prefHeight="60" />
+
+            <Button text="My Records" onAction="#handleRecords"
+                    styleClass="dashboard-button"
+                    prefWidth="300" prefHeight="60" />
+
+        </VBox>
+
+        <Button text="Logout" onAction="#handleBack"
+                styleClass="logout-button"
+                prefWidth="200" prefHeight="45">
+            <VBox.margin>
+                <Insets top="20"/>
+            </VBox.margin>
+        </Button>
+
+    </VBox>
+
+</VBox>

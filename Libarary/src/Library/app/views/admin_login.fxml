@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="40"
+      stylesheets="@admin_login.css"
+      style="-fx-padding: 50; -fx-background: linear-gradient(to bottom right, #1e3a8a, #0c4a6e);"
+      prefWidth="800" prefHeight="600"
+      xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="Library.app.controllers.AdminLoginController">
+
+    <VBox alignment="CENTER" spacing="30" 
+          style="-fx-background-color: rgba(255, 255, 255, 0.95); -fx-background-radius: 30; -fx-padding: 50;"
+          maxWidth="450">
+
+        <Label text="ADMIN LOGIN"
+               style="-fx-font-size: 32px; -fx-font-weight: bold; -fx-text-fill: #1e40af;"/>
+        
+        <Label text="Enter your admin credentials"
+               style="-fx-text-fill: #6b7280; -fx-font-size: 14px;"/>
+
+        <VBox spacing="15" alignment="CENTER" style="-fx-padding: 20 0 0 0;">
+            <Label text="Admin ID"
+                   style="-fx-font-size: 14px; -fx-text-fill: #374151; -fx-font-weight: bold;"/>
+
+            <TextField fx:id="adminIdField" promptText="Enter your Admin ID"
+                       styleClass="modern-text-field"
+                       prefWidth="320" prefHeight="45"/>
+        </VBox>
+
+        <Button fx:id="loginBtn" text="LOGIN" onAction="#handleLogin"
+                styleClass="login-button"
+                prefWidth="200" prefHeight="50"
+                defaultButton="true"/>
+
+        <Label fx:id="messageLabel" 
+               style="-fx-font-size: 13px; -fx-font-weight: bold;" 
+               wrapText="true" textAlignment="CENTER"/>
+
+        <Button fx:id="backBtn" text="← Back to Home" onAction="#handleBack"
+                styleClass="back-button"
+                prefWidth="180" prefHeight="40"/>
+
+    </VBox>
+
+</VBox>

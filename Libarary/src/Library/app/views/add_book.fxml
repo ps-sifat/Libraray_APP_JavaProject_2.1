@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="400" prefWidth="600" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Library.app.controllers.AddBookController">
+
+    <Label layoutX="55.0" layoutY="43.0" style="-fx-font-size: 20;" text="Add New Book" />
+
+    <Label layoutX="219.0" layoutY="79.0" text="Title:" />
+    <TextField fx:id="titleField" layoutX="262.0" layoutY="75" prefHeight="25.0" prefWidth="188.0" />
+
+    <Label layoutX="194.0" layoutY="119.0" text="Category:" />
+    <TextField fx:id="categoryField" layoutX="262.0" layoutY="115" prefHeight="25.0" prefWidth="188.0" />
+
+    <Label layoutX="95.0" layoutY="159.0" text="Authors  (comma-separated):" />
+    <TextField fx:id="authorsField" layoutX="262.0" layoutY="155" prefHeight="25.0" prefWidth="188.0" />
+
+    <Label layoutX="193.0" layoutY="199.0" text="Publisher:" />
+    <TextField fx:id="publisherField" layoutX="262.0" layoutY="195" prefHeight="25.0" prefWidth="188.0" />
+
+    <Label layoutX="202.0" layoutY="240.0" text="Pages:" />
+    <TextField fx:id="pagesField" layoutX="262.0" layoutY="236.0" prefHeight="25.0" prefWidth="188.0" />
+
+    <Button layoutX="381.0" layoutY="281.0" onAction="#handleAddBook" text="Add Book" />
+    <Button layoutX="14.0" layoutY="18.0" onAction="#handleBack" text="Back" />
+
+    <Label fx:id="messageLabel" layoutX="150" layoutY="320" textFill="red" />
+</AnchorPane>

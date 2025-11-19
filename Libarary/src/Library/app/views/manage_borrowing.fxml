@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane stylesheets="@admin_common.css"
+            style="-fx-background: linear-gradient(to bottom, #e0f2fe, #f0f9ff);"
+            prefWidth="1000" prefHeight="700"
+            xmlns="http://javafx.com/javafx/17.0.12"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="Library.app.controllers.ManageBorrowingController">
+
+    <top>
+        <VBox spacing="20" style="-fx-background-color: white; -fx-padding: 25; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 2);">
+            <Label text="Manage Borrowing" style="-fx-text-fill: #1e40af; -fx-font-size: 28px; -fx-font-weight: bold;" />
+
+            <HBox spacing="15" alignment="CENTER_LEFT">
+                <Label text="Search:" style="-fx-text-fill: #374151; -fx-font-size: 14px; -fx-font-weight: bold;" />
+                <TextField fx:id="searchField" promptText="Search by Item ID, Title or Author..."
+                           styleClass="modern-text-field" HBox.hgrow="ALWAYS" prefHeight="40" />
+            </HBox>
+
+            <Label fx:id="messageLabel" style="-fx-text-fill: #0369a1; -fx-font-size: 13px;" wrapText="true" />
+        </VBox>
+    </top>
+
+    <center>
+        <VBox spacing="15" style="-fx-padding: 20;">
+            <Label text="Book Inventory" style="-fx-text-fill: #374151; -fx-font-size: 16px; -fx-font-weight: bold;" />
+
+            <TableView fx:id="booksTable" VBox.vgrow="ALWAYS" styleClass="modern-table">
+                <columns>
+                    <TableColumn fx:id="idColumn" text="Item ID" prefWidth="100"/>
+                    <TableColumn fx:id="titleColumn" text="Title" prefWidth="250"/>
+                    <TableColumn fx:id="authorsColumn" text="Authors" prefWidth="200"/>
+                    <TableColumn fx:id="statusColumn" text="Status" prefWidth="120"/>
+                </columns>
+            </TableView>
+
+            <HBox spacing="15" alignment="CENTER">
+                <Button text="Check Out" onAction="#handleCheckOut"
+                        styleClass="success-button" prefWidth="150" prefHeight="45" />
+                <Button text="Check In" onAction="#handleCheckIn"
+                        styleClass="admin-button" prefWidth="150" prefHeight="45" />
+                <Button text="Extend" onAction="#handleExtend"
+                        styleClass="warning-button" prefWidth="150" prefHeight="45" />
+                <Button text="Back to Dashboard" onAction="#handleBack"
+                        styleClass="danger-button" prefWidth="220" prefHeight="45" />
+            </HBox>
+        </VBox>
+    </center>
+
+</BorderPane>

@@ -1,0 +1,108 @@
+
+.admin-button {
+    -fx-background-color: linear-gradient(to right, #1e3a8a, #1e40af);
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 25;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(30, 58, 138, 0.6), 15, 0, 0, 3);
+}
+
+.admin-button:hover {
+    -fx-background-color: linear-gradient(to right, #2563eb, #3b82f6);
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.8), 20, 0, 0, 5);
+}
+
+.admin-button:pressed {
+    -fx-background-color: linear-gradient(to right, #1e40af, #1d4ed8);
+    -fx-effect: dropshadow(gaussian, rgba(30, 64, 175, 0.9), 10, 0, 0, 2);
+}
+
+.success-button {
+    -fx-background-color: linear-gradient(to right, #10b981, #059669);
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 20;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(16, 185, 129, 0.6), 12, 0, 0, 3);
+}
+
+.success-button:hover {
+    -fx-background-color: linear-gradient(to right, #34d399, #10b981);
+    -fx-effect: dropshadow(gaussian, rgba(52, 211, 153, 0.8), 15, 0, 0, 5);
+}
+
+.warning-button {
+    -fx-background-color: linear-gradient(to right, #f59e0b, #d97706);
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 20;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(245, 158, 11, 0.6), 12, 0, 0, 3);
+}
+
+.warning-button:hover {
+    -fx-background-color: linear-gradient(to right, #fbbf24, #f59e0b);
+    -fx-effect: dropshadow(gaussian, rgba(251, 191, 36, 0.8), 15, 0, 0, 5);
+}
+
+.danger-button {
+    -fx-background-color: linear-gradient(to right, #ef4444, #dc2626);
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 20;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(239, 68, 68, 0.6), 12, 0, 0, 3);
+}
+
+.danger-button:hover {
+    -fx-background-color: linear-gradient(to right, #f87171, #ef4444);
+    -fx-effect: dropshadow(gaussian, rgba(239, 68, 68, 0.8), 15, 0, 0, 5);
+}
+
+.danger-button:pressed {
+    -fx-background-color: linear-gradient(to right, #dc2626, #b91c1c);
+    -fx-effect: dropshadow(gaussian, rgba(220, 38, 38, 0.9), 10, 0, 0, 2);
+}
+
+.modern-text-field {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-border-color: #d1d5db;
+    -fx-border-width: 2;
+    -fx-border-radius: 10;
+    -fx-padding: 10 15 10 15;
+    -fx-font-size: 14px;
+    -fx-text-fill: #1f2937;
+    -fx-prompt-text-fill: #9ca3af;
+}
+
+.modern-text-field:focused {
+    -fx-border-color: #1e40af;
+    -fx-effect: dropshadow(gaussian, rgba(30, 64, 175, 0.3), 8, 0, 0, 0);
+}
+
+.modern-combo-box {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-border-color: #d1d5db;
+    -fx-border-width: 2;
+    -fx-border-radius: 10;
+    -fx-font-size: 14px;
+}
+
+.modern-combo-box:focused {
+    -fx-border-color: #1e40af;
+}
+
+.modern-table {
+    -fx-background-color: white;
+    -fx-background-radius: 15;
+    -fx-border-color: #e5e7eb;
+    -fx-border-width: 1;
+    -fx-border-radius: 15;
+}

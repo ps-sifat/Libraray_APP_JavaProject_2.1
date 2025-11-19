@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" prefHeight="600" prefWidth="800" spacing="40" style="-fx-padding: 50; -fx-background-color: #0a0a23;" stylesheets="@member_login.css" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/17.0.12" fx:controller="Library.app.controllers.MemberLoginController">
+
+    <VBox alignment="CENTER" maxWidth="450" spacing="30" style="-fx-background-color: rgba(255, 255, 255, 0.1); -fx-background-radius: 30; -fx-padding: 50;">
+
+        <Label style="-fx-font-size: 32px; -fx-font-weight: bold; -fx-text-fill: #1e40af;" text="MEMBER LOGIN" />
+
+        <Label style="-fx-text-fill: #6b7280; -fx-font-size: 14px;" text="Enter your credentials to continue" />
+
+        <VBox alignment="CENTER" spacing="15" style="-fx-padding: 20 0 0 0;">
+            <Label style="-fx-font-size: 14px; -fx-text-fill: #374151; -fx-font-weight: bold;" text="Member ID" />
+
+            <TextField fx:id="memberIdField" opacity="0.32" prefHeight="45" prefWidth="320" promptText="Enter your Member ID" styleClass="modern-text-field" />
+        </VBox>
+
+        <Button fx:id="loginBtn" defaultButton="true" onAction="#handleLogin" prefHeight="50" prefWidth="200" styleClass="login-button" text="LOGIN" />
+
+
+        <Label fx:id="messageLabel" style="-fx-font-size: 13px; -fx-font-weight: bold;" textAlignment="CENTER" wrapText="true" />
+
+        <Button fx:id="backBtn" onAction="#handleBack" prefHeight="40" prefWidth="180" styleClass="back-button" text="← Back to Home" />
+
+    </VBox>
+
+</VBox>

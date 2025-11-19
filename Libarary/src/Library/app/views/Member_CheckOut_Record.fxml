@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane style="-fx-background-color: #f5f5f5;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Library.app.controllers.MemberCheckOutRecordsController">
+
+    <top>
+        <VBox spacing="15" style="-fx-background-color: white; -fx-padding: 20; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 2);">
+            <Label text="My Checkout Records" textFill="#2196F3">
+                <font>
+                    <Font name="System Bold" size="28" />
+                </font>
+            </Label>
+
+            <Label fx:id="lblMemberInfo" style="-fx-text-fill: #555; -fx-font-size: 15px;" text="Member: Loading...">
+                <font>
+                    <Font size="15" />
+                </font>
+            </Label>
+
+            <Separator style="-fx-background-color: #e0e0e0;" />
+
+            <HBox spacing="40" alignment="CENTER_LEFT">
+                <VBox spacing="5" alignment="CENTER_LEFT">
+                    <Label text="Total Records" style="-fx-text-fill: #999; -fx-font-size: 12px;" />
+                    <Label fx:id="lblTotalBorrowed" style="-fx-text-fill: #2196F3; -fx-font-size: 24px; -fx-font-weight: bold;" text="0" />
+                </VBox>
+                <VBox spacing="5" alignment="CENTER_LEFT">
+                    <Label text="Currently Borrowed" style="-fx-text-fill: #999; -fx-font-size: 12px;" />
+                    <Label fx:id="lblCurrentlyBorrowed" style="-fx-text-fill: #4CAF50; -fx-font-size: 24px; -fx-font-weight: bold;" text="0" />
+                </VBox>
+                <VBox spacing="5" alignment="CENTER_LEFT">
+                    <Label text="Overdue Items" style="-fx-text-fill: #999; -fx-font-size: 12px;" />
+                    <Label fx:id="lblOverdueCount" style="-fx-text-fill: #F44336; -fx-font-size: 24px; -fx-font-weight: bold;" text="0" />
+                </VBox>
+            </HBox>
+
+            <HBox alignment="CENTER_LEFT" spacing="10">
+                <Label style="-fx-text-fill: #555; -fx-font-size: 14px;" text="Filter by Status:">
+                    <font>
+                        <Font size="14" />
+                    </font>
+                </Label>
+                <ComboBox fx:id="filterCombo" prefWidth="150" style="-fx-font-size: 14px;" />
+                <Button text="Refresh" onAction="#handleRefresh"
+                        style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 13px; -fx-cursor: hand;"
+                        prefWidth="100" prefHeight="32"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox spacing="15" style="-fx-padding: 20;">
+            <Label text="Checkout History" textFill="#333">
+                <font>
+                    <Font name="System Bold" size="16"/>
+                </font>
+            </Label>
+
+            <TableView fx:id="tableRecords" prefHeight="400" prefWidth="900" VBox.vgrow="ALWAYS"
+                       style="-fx-background-color: white; -fx-border-color: #ddd; -fx-border-radius: 4;">
+                <columns>
+                    <TableColumn fx:id="colItemId" prefWidth="100" text="Item ID" />
+                    <TableColumn fx:id="colItemName" prefWidth="280" text="Item Name" />
+                    <TableColumn fx:id="colActionTime" prefWidth="180" text="Action Time" />
+                    <TableColumn fx:id="colStatus" prefWidth="120" text="Status" />
+                    <TableColumn fx:id="colDueDate" prefWidth="140" text="Due Date" />
+                    <TableColumn fx:id="colOverdue" prefWidth="80" text="Overdue" />
+                </columns>
+                <placeholder>
+                    <Label text="No checkout records found." textFill="#999">
+                        <font>
+                            <Font size="14"/>
+                        </font>
+                    </Label>
+                </placeholder>
+            </TableView>
+
+            <HBox alignment="CENTER" spacing="15">
+                <Button onAction="#handleCheckIn" prefHeight="40" prefWidth="150"
+                        style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 14px; -fx-cursor: hand;"
+                        text="Check In" />
+                <Button onAction="#handleExtend" prefHeight="40" prefWidth="150"
+                        style="-fx-background-color: #FF9800; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 14px; -fx-cursor: hand;"
+                        text="Extend Loan" />
+                <Button onAction="#handleExportRecords" prefHeight="40" prefWidth="150"
+                        style="-fx-background-color: #9C27B0; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 14px; -fx-cursor: hand;"
+                        text="Export Records" />
+                <Button onAction="#handleBack" prefHeight="40" prefWidth="180"
+                        style="-fx-background-color: #757575; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 14px; -fx-cursor: hand;"
+                        text="Back to Dashboard" />
+            </HBox>
+
+            <Label fx:id="messageLabel" textFill="#4CAF50" wrapText="true">
+                <font>
+                    <Font size="13"/>
+                </font>
+            </Label>
+        </VBox>
+    </center>
+
+</BorderPane>

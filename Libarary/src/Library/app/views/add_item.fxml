@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<VBox alignment="CENTER" spacing="40"
+      stylesheets="@admin_common.css"
+      style="-fx-padding: 50; -fx-background: linear-gradient(to bottom right, #1e3a8a, #0c4a6e);"
+      prefWidth="800" prefHeight="600"
+      xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="Library.app.controllers.AddItemController">
+
+    <VBox alignment="CENTER" spacing="30" 
+          style="-fx-background-color: rgba(255, 255, 255, 0.95); -fx-background-radius: 30; -fx-padding: 50;"
+          maxWidth="500">
+
+        <Label text="ADD NEW ITEM" style="-fx-font-size: 32px; -fx-font-weight: bold; -fx-text-fill: #1e40af;" />
+        
+        <Label text="Choose item type to add" style="-fx-text-fill: #6b7280; -fx-font-size: 16px;" />
+
+        <VBox alignment="CENTER" spacing="20" style="-fx-padding: 30 0 0 0;">
+            <Button text="Add New Book" onAction="#handleAddBook"
+                    styleClass="admin-button" prefWidth="300" prefHeight="60" />
+
+            <Button text="Add New Publication" onAction="#handleAddPublication"
+                    styleClass="admin-button" prefWidth="300" prefHeight="60" />
+        </VBox>
+
+        <Button text="← Back to Dashboard" onAction="#handleBack"
+                styleClass="danger-button" prefWidth="220" prefHeight="45">
+            <VBox.margin><Insets top="20"/></VBox.margin>
+        </Button>
+
+    </VBox>
+
+</VBox>
